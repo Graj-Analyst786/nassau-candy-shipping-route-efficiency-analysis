@@ -1,53 +1,57 @@
-# Python – Nassau Candy Distributor Analysis
+# Streamlit – Nassau Candy Distributor Dashboard
 
 ## Project Overview
 
-This folder contains the Python-based analysis of the Nassau Candy Distributor dataset.
+This folder contains the interactive Streamlit dashboard developed for the Nassau Candy Distributor data analytics project.
 
-The objective is to analyze sales performance, factory operations, products, geographical distribution, and factory-to-customer route combinations using Python.
+The dashboard presents business insights through interactive visualizations, KPIs, filters, and detailed analytical pages.
 
-## Tools \& Libraries
+## Technologies Used
 
 * Python
-* Jupyter Notebook
+* Streamlit
 * Pandas
 * NumPy
-* Matplotlib
-* Seaborn
 * Plotly
-* Streamlit
 
-## Key Activities
+## Dashboard Pages
 
-* Data loading and inspection
-* Data cleaning and preprocessing
-* Missing-value and duplicate analysis
-* Data modelling and table merging
-* Exploratory Data Analysis (EDA)
-* Sales and profitability analysis
-* Factory and product performance analysis
-* Geographical and route analysis
-* Data visualization
-* Interactive dashboard development using Streamlit
+1. **Executive Overview** – Overall business performance and key KPIs.
+2. **Factory Analysis** – Factory-wise sales and profitability analysis.
+3. **Product Analysis** – Product performance and ABC classification.
+4. **Geography \& Routes** – Regional performance and factory-to-customer route combinations.
+5. **Shipping Analysis** – Shipping-mode usage and order/ship date analysis.
+6. **Transaction Explorer** – Detailed transaction-level data exploration.
 
-## Project Files
+## Key Features
 
-The Python folder contains Jupyter notebooks, Python scripts, and related analytical resources.
+* Interactive sidebar navigation
+* Dynamic filters
+* KPI cards
+* Interactive Plotly charts
+* Factory and product comparisons
+* Geographical analysis
+* Detailed transaction exploration
 
-## Key Business Questions
+## How to Run the Application
 
-1. Which factories generate the highest sales?
-2. Which products contribute most to total sales?
-3. Which geographical regions generate the highest revenue?
-4. Which factory-to-customer route combinations have the highest sales?
-5. How does shipping-mode usage vary?
-6. What business insights can help improve operational decisions?
+Install the required libraries:
 
-## Important Note
+```bash
+pip install -r requirements.txt
+```
 
-This analysis uses the available dataset. Route combinations represent factory and destination combinations, not verified physical road routes. Actual delivery distances and transportation costs are not available in the source data.
+Run the Streamlit application:
 
-\---
+```bash
+python -m streamlit run app.py
+```
+
+## Important Data Limitations
+
+The available dataset does not contain verified road distances, GPS coordinates, actual transportation costs, or confirmed delivery performance. Therefore, route analysis is based on factory and destination combinations rather than actual road-route efficiency.
+
+## Project Information
 
 **Project:** Factory-to-Customer Shipping Route Efficiency Analysis  
 **Dataset:** Nassau Candy Distributor
